@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 # Regex patterns for each category
 patterns = {
     "Emails": r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$",
